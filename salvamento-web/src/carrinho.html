@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/home.css">
+    <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/menu.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+        integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Carrinho - PODS</title>
+    <style>
+        body {
+            background-color: #626d8a;
+            font-family: 'Monda', sans-serif;
+        }
+
+        .carrinho-section {
+            text-align: center;
+            color: #fff;
+        }
+
+        .carrinho-container {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px;
+            border-radius: 10px;
+            background: linear-gradient(145deg, #3b3f4d, #2a2d38);
+            box-shadow: 20px 20px 60px #1e212b, -20px -20px 60px #4a4e5a;
+        }
+
+        .carrinho-itens, .carrinho-detalhes, .carrinho-total {
+            flex: 1;
+            margin: 10px;
+            padding: 20px;
+            border-radius: 10px;
+            background: rgba(255, 255, 255, 0.1);
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+        }
+
+        .btn-defult {
+            background-color: #fbff00;
+            color: #000;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+
+        .btn-defult:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px rgba(251, 255, 0, 0.5);
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav id="navbar">
+            <i class="fa-solid fa-yin-yang" id="nav_logo">PODS</i>
+
+            <ul id="nav_list">
+                <li class="nav-item active">
+                    <a href="index.html">Inicio</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="menu.html">Nossos produtos</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="#testemunhas">Avaliação</a>
+                </li>
+            </ul>
+
+            <button class="btn-defult">
+                PEÇA AQUI
+            </button>
+
+            <button id="mobile_btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </nav>
+
+        <div id="mobile_menu">
+            <ul id="mobile_nav_list">
+                <li class="nav-item">
+                    <a href="index.html">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="menu.html">Nossos produtos</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#testemunhas">Avaliação</a>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <section class="carrinho-section">
+            <h1>Seu Carrinho</h1>
+            <div class="carrinho-container">
+                <div class="carrinho-itens">
+                    <p>Seu carrinho está vazio.</p>
+                </div>
+                <div class="carrinho-detalhes">
+                    <h3>Detalhes do Pedido</h3>
+                    <form id="pedidoForm">
+                        <label for="nome">Nome:</label>
+                        <input type="text" id="nome" required>
+
+                        <label for="telefone">Telefone:</label>
+                        <input type="tel" id="telefone" required>
+
+                        <label for="endereco">Endereço:</label>
+                        <input type="text" id="endereco" required>
+                    </form>
+                </div>
+                <div class="carrinho-total">
+                    <h3>Total: R$ 0,00</h3>
+                    <button id="finalizarBtn" class="btn-defult">Finalizar Compra</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://js.stripe.com/v3/"></script>
+    <script>
+      const stripeClient = Stripe('pk_test_51T43PbDwpDkkus0I1lUjPHCpumdT5A9P2rbGpsfrVfBUjTc2Sicq3aa5RkEgEYqhCZTAsU1HljgxgIOAxmsN1nuK00mzDAcfHp');
+    </script>
+    <script src="scripts/animations.js"></script>
+    <script src="scripts/carrinho.js"></script>
+</body>
+</html>

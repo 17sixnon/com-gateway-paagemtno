@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/home.css">
+    <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/menu.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+        integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Cardápio - PODS</title>
+</head>
+
+<body>
+    <header>
+        <nav id="navbar">
+            <i class="fa-solid fa-yin-yang" id="nav_logo">PODS</i>
+
+            <ul id="nav_list">
+                <li class="nav-item active ">
+                    <a href="index.html">Inicio</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="menu.html">Nossos produtos</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="sobre.html">Sobre nós</a>
+                </li>
+            </ul>
+
+            <button class="btn-defult">
+                PEÇA AQUI
+            </button>
+
+            <button id="mobile_btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </nav>
+
+        <div id="mobile_menu">
+            <ul id="mobile_nav_list">
+                <li class="nav-item">
+                    <a href="index.html">Inicio</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="menu.html">Nossos produtos</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="sobre.html">Sobre nós</a>
+                </li>
+            </ul>
+            <button class="btn-defult">
+                PEÇA AQUI
+            </button>
+        </div>
+    </header>
+
+    <main id="content">
+        <section id="menu">
+            <h2 class="section-title"></h2>
+            <h3 class="section-subtitle">TODOS OS NOSSOS PRODUTOS<i class="fa-solid fa-dolly"></i></h3>
+
+                    
+                 <div id="Produtos">
+                    <div class="Produto">
+                        <div class="Produto-icons">
+                            <i class="fa-solid fa-dolly"></i>
+                        </div>
+
+                        <img src="imgs/V80.jpeg" class="Produto-image" alt="">
+                        <h3 class="Produto-title">
+                            IGNITE V80 8K (NOVA EDIÇÃO)
+                        </h3>
+
+                        <span class="Produto-description">
+                            IGNITE V80 8K (NOVA EDIÇÃO)
+                        </span>
+
+                        <div class="Produtos-price">
+                            <h4>R$92,00</h4>
+                            <button class="btn-defult">
+                                <i class="fa-solid fa-basket-shopping"></i>
+                            </button>
+                        </div>
+
+                    </div>
+
+                    <div class="Produto">
+                        <div class="Produto-icons">
+                            <i class="fa-solid fa-dolly"></i>
+                        </div>
+
+                        <img src="imgs/1764783023693073af86048_500_500.jpeg" class="Produto-image" alt="">
+                        <h3 class="Produto-title">
+                            IGNITE V55 5K
+                        </h3>
+
+                        <span class="Produto-description">
+                            IGNITE V55 5K
+
+                        </span>
+
+                        <div class="Produtos-price">
+                            <h4>R$75,00</h4>
+                            <button class="btn-defult">
+                                <i class="fa-solid fa-basket-shopping"></i>
+                            </button>
+                        </div>
+
+                    </div>
+
+                    <div class="Produto">
+                        <div class="Produto-icons">
+                            <i class="fa-solid fa-dolly"></i>
+                        </div>
+
+                        <img src="imgs/refil.jpeg" class="Produto-image" alt="">
+                        <h3 class="Produto-title">
+                            NICSALT BLACK SHEEP
+                        </h3>
+
+                        <span class="Produto-description">
+                            NICSALT BLACK SHEEP 30ml 35mg
+                        </span>
+
+                        <div class="Produtos-price">
+                            <h4>R$92,00</h4>
+                            <button class="btn-defult">
+                                <i class="fa-solid fa-basket-shopping"></i>
+                            </button>
+                        </div>
+                    </div>
+
+
+                    <div class="Produto">
+                        <div class="Produto-icons">
+                            <i class="fa-solid fa-dolly"></i>
+                        </div>
+
+                        <img src="imgs/REFIL ELFBAR EW 16K.jpeg" class="Produto-image" alt="">
+                        <h3 class="Produto-title">
+                            REFIL ELFBAR EW 16K
+                        </h3>
+
+                        <span class="Produto-description">
+                            ⚠️⚠️⚠️⚠️⚠️⚠️ Somente refil. É NECESSÁRIO TER A BATERIA PARA FUNCIONAR. ⚠️⚠️⚠️⚠️⚠️⚠️
+                        </span>
+
+                        <div class="Produtos-price">
+                            <h4>R$79,00</h4>
+                            <button class="btn-defult">
+                                <i class="fa-solid fa-basket-shopping"></i>
+                            </button>
+                        </div>
+                    </div>
+
+
+        </section>
+
+        <!-- Modal -->
+        <div id="productModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2 id="modalTitle"></h2>
+                <img id="modalImage" src="" alt="" style="width: 100%; max-width: 200px; border-radius: 12px;">
+                <p id="modalDescription"></p>
+                <p id="modalPrice"></p>
+                <div id="modalFlavors">
+                    <h3>Sabores Disponíveis:</h3>
+                    <ul id="flavorsList"></ul>
+                </div>
+                <div id="freteCalculator">
+                    <h3>Calcular Frete</h3>
+                    <input type="text" id="cepInput" placeholder="Digite seu CEP" maxlength="8">
+                    <button id="calculateFreteBtn" class="btn-defult">Calcular</button>
+                    <p id="freteResult"></p>
+                </div>
+                <button id="orderBtn" class="btn-defult">Fazer Pedido</button>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Notificação -->
+    <div id="notification" class="notification">
+        <span id="notificationMessage"></span>
+        <button id="closeNotification">&times;</button>
+    </div>
+
+    <script src="animations.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

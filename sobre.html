@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sobre nós — PODS</title>
+
+  <link rel="stylesheet" href="styles/style.css">
+  <link rel="stylesheet" href="styles/header.css">
+  <link rel="stylesheet" href="styles/sobre.css">
+
+  <!-- Font Awesome (ícones usados no nav e cards) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+  <header>
+    <nav id="navbar" class="site-nav">
+      <i class="fa-solid fa-yin-yang" id="nav_logo">PODS</i>
+      <a href="index.html" id="brand" class="brand" aria-label="PODS — voltar para início">
+      </a>
+
+      <ul id="nav_list" class="nav-list">
+        <li class="nav-item"><a href="index.html">Início</a></li>
+        <li class="nav-item"><a href="menu.html">Produtos</a></li>
+        <li class="nav-item active"><a href="sobre.html">Sobre nós</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a class="btn-cta" href="menu.html">Peça aqui</a>
+        <button id="mobile_btn" class="mobile-toggle" aria-label="Abrir menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="home" class="page-main">
+    <section class="hero animate">
+      <div class="hero-left">
+        <h1>Somos PODS — sabor, qualidade e identidade</h1>
+        <p class="lead">
+          Entregamos conveniência com responsabilidade. Produtos selecionados,
+          atendimento humano e compromisso com a sua experiência.
+        </p>
+
+        <div class="cta-row">
+          <a class="btn-cta" href="menu.html">Ver produtos</a>
+          <a class="btn-cta ghost" href="carrinho.html">Ver carrinho</a>
+        </div>
+
+        <div class="grid">
+          <article class="card">
+            <h3>Missão</h3>
+            <p>Oferecer produtos com padrão de qualidade, entrega ágil e atendimento claro — sempre priorizando segurança e higiene.</p>
+          </article>
+
+          <article class="card">
+            <h3>Visão</h3>
+            <p>Ser referência local em conveniência e variedade no segmento, mantendo relação transparente com clientes e fornecedores.</p>
+          </article>
+
+          <article class="card">
+            <h3>Valores</h3>
+            <p>Transparência, compromisso, qualidade e respeito. Buscamos melhorar diariamente a experiência de compra do cliente.</p>
+          </article>
+        </div>
+
+        <div class="contact">
+          <div class="info">Email: contato@pods.exemplo</div>
+          <div class="info">Telefone: (00) 0 0000-0000</div>
+          <div class="info">Endereço: Centro — Horário: 10:00–22:00</div>
+        </div>
+      </div>
+
+      <aside class="hero-right" aria-hidden="true">
+        <div class="pod-mock">PODS<br>EDITION</div>
+      </aside>
+    </section>
+
+    <section class="highlights animate">
+      <h2 class="section-title">Destaques</h2>
+      <div class="grid">
+        <div class="card">
+          <h3><i class="fa-solid fa-shield-halved"></i> Segurança</h3>
+          <p>Procedimentos de manuseio e embalagens que preservam a integridade do produto.</p>
+        </div>
+
+        <div class="card">
+          <h3><i class="fa-solid fa-truck-fast"></i> Entrega rápida</h3>
+          <p>Parcerias locais para entregas no mesmo dia sempre que possível.</p>
+        </div>
+
+        <div class="card">
+          <h3><i class="fa-solid fa-hand-holding-heart"></i> Atendimento</h3>
+          <p>Suporte humano para tirar dúvidas e ajudar na escolha do produto.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="animations.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

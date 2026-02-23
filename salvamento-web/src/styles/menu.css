@@ -1,0 +1,52 @@
+# menu.css
+
+# Estilos para o menu de navegação
+# Definindo a aparência dos itens do menu com um efeito 3D amarelo
+
+# Resetando margens e preenchimentos
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+# Estilo do contêiner do menu
+#navbar {
+    background-color: #626d8a; /* Cor de fundo do navbar */
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+#nav_list {
+    display: flex;
+    list-style: none;
+    gap: 48px;
+}
+
+#nav_list .nav-item {
+    position: relative;
+    transition: transform 0.3s, color 0.3s;
+}
+
+#nav_list .nav-item a {
+    text-decoration: none;
+    color: white; /* Cor do texto */
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+#nav_list .nav-item:hover {
+    transform: translateY(-5px) rotateY(10deg); /* Efeito 3D ao passar o mouse */
+    color: #fbff00; /* Cor amarela ao passar o mouse */
+}
+
+#nav_list .nav-item.active a {
+    color: #fbff00; /* Cor amarela para o item ativo */
+    text-shadow: 0 0 10px rgba(251, 255, 0, 0.8); /* Efeito de brilho para o item ativo */
+}

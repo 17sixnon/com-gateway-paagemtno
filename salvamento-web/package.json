@@ -1,0 +1,25 @@
+{
+  "name": "salvamento-web",
+  "version": "1.0.0",
+  "description": "Um aplicativo de carrinho de compras com animações 3D e uma interface amigável.",
+  "main": "src/index.html",
+  "scripts": {
+    "start": "live-server src",
+    "build": "echo 'Build process not defined yet.'",
+    "test": "echo 'No tests defined.'"
+  },
+  "keywords": [
+    "carrinho",
+    "compras",
+    "animações",
+    "3D"
+  ],
+  "author": "Seu Nome",
+  "license": "MIT",
+  "dependencies": {
+    "jquery": "^3.7.1"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.1"
+  }
+}

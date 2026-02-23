@@ -1,0 +1,531 @@
+#menu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    animation: fadeIn 1s ease-out;
+}
+
+#Produtos {
+    width: 100%;    
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 28px;
+    margin: 34px 0;
+}
+
+.Produto {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 16px;
+    gap: 15px;
+    width: 25%;
+    padding: 20px;
+    background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 1px solid rgba(251, 255, 0, 0.3);
+    cursor: pointer;
+}
+
+.Produto:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.15);
+    border-color: rgba(251, 255, 0, 0.8);
+}
+
+.Produto-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+.Produto:hover .Produto-image {
+    transform: scale(1.05);
+}
+
+.Produto-icons {
+    position: absolute;
+    background: linear-gradient(135deg, rgb(160, 214, 33) 0%, rgb(140, 190, 0) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    color: #fff;
+    width: 60px;
+    height: 60px;
+    right: -8px;
+    top: -8px;
+    border-radius: 0 30px 0 30px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(160, 214, 33, 0.3);
+}
+
+.Produto:hover .Produto-icons {
+    transform: scale(1.1);
+}
+
+.Produto-title {
+    color: #1a1a1a;
+    font-size: 1.1rem;
+    text-align: center;
+    font-weight: 700;
+    transition: color 0.3s ease;
+}
+
+.Produto:hover .Produto-title {
+    color: #fbff00;
+}
+
+.Produto-description {
+    color: #666;
+    text-align: center;
+    font-size: 0.9rem;
+    line-height: 1.4;
+}
+
+.Produtos-price {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    width: 100%;
+    margin-top: 8px;
+}
+
+.Produtos-price h4 {
+    font-size: 1.3rem;
+    color: #4ade80;
+    font-weight: 700;
+    margin: 0;
+}   
+
+@media screen and (max-width: 1170px) {
+    #Produtos{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .Produto {
+        width: calc(50% - 10px);
+    }
+}
+
+@media screen and (max-width: 590px){
+    .Produto {
+        width: calc(100% - 12px);
+    }
+
+    #menu .section-subtitle {
+        text-align: center;
+    }
+
+    #Produtos {
+        margin: 20px 0;
+        gap: 15px;
+    }
+}
+
+
+
+
+.Produto-image {
+    height: 300px;
+    border-radius: 12px;
+    box-shadow: 0px 0px 10px 2px rgb(0, 0, 0, 0.5);
+}
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 10;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(98, 109, 138, 0.8);
+    backdrop-filter: blur(10px);
+    animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.modal-content {
+    background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+    margin: 5% auto;
+    padding: 35px;
+    border: none;
+    width: 90%;
+    max-width: 700px;
+    border-radius: 16px;
+    text-align: center;
+    max-height: 80vh;
+    overflow-y: auto;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    position: relative;
+    border: 2px solid #fbff00;
+    animation: slideInModal 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@keyframes slideInModal {
+    from {
+        transform: scale(0.9) translateY(-30px);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1) translateY(0);
+        opacity: 1;
+    }
+}
+
+.close {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    color: #626d8a;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+.close:hover {
+    color: #fff;
+    background-color: #fbff00;
+    transform: rotate(90deg);
+}
+
+#modalTitle {
+    font-size: 2rem;
+    background: linear-gradient(135deg, #fbff00 0%, #e6e600 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 15px;
+    font-weight: 900;
+}
+
+#modalImage {
+    width: 100%;
+    max-width: 280px;
+    border-radius: 12px;
+    margin: 20px 0;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+    border: 3px solid #fbff00;
+    transition: transform 0.3s ease;
+}
+
+#modalImage:hover {
+    transform: scale(1.05);
+}
+
+#modalDescription {
+    font-size: 1.05rem;
+    color: #666;
+    margin: 15px 0;
+    line-height: 1.6;
+}
+   
+
+
+#modalPrice {
+    font-size: 1.6rem;
+    color: #4ade80;
+    font-weight: 900;
+    margin: 15px 0;
+}
+
+#modalFlavors {
+    text-align: left;
+    margin: 25px 0;
+    padding: 20px;
+    background: rgba(251, 255, 0, 0.05);
+    border-radius: 12px;
+    border: 1px solid rgba(251, 255, 0, 0.2);
+}
+
+#modalFlavors h3 {
+    font-size: 1.2rem;
+    color: #1a1a1a;
+    margin-bottom: 12px;
+    font-weight: 700;
+}
+
+#flavorsList {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#flavorsList li {
+    background: linear-gradient(135deg, #fbff00 0%, #ffd85a 100%);
+    padding: 10px 14px;
+    border-radius: 20px;
+    font-size: 0.95rem;
+    color: #1a1a1a;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+#flavorsList li:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(251, 255, 0, 0.3);
+}
+
+#flavorsList li.selected {
+    background: linear-gradient(135deg, #fbff00 0%, #ffeb3b 100%);
+    border-color: #1a1a1a;
+    box-shadow: 0 0 0 3px rgba(251, 255, 0, 0.3);
+}
+
+#freteCalculator {
+    margin: 25px 0;
+    padding: 20px;
+    background: linear-gradient(135deg, #f0f4ff 0%, #eff2ff 100%);
+    border-radius: 12px;
+    border: 2px solid #fbff00;
+}
+
+#freteCalculator h3 {
+    margin-bottom: 15px;
+    color: #1a1a1a;
+    font-weight: 700;
+}
+
+#cepInput {
+    padding: 12px 14px;
+    border: 2px solid #fbff00;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 250px;
+    margin: 10px 0;
+    font-size: 1rem;
+    background: #fff;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+#cepInput:focus {
+    outline: none;
+    border-color: #e6e600;
+    box-shadow: 0 0 0 3px rgba(251, 255, 0, 0.2);
+}
+
+#cepInput::placeholder {
+    color: #999;
+}
+
+#calculateFreteBtn {
+    padding: 11px 20px;
+    background: linear-gradient(135deg, #fbff00 0%, #e6e600 100%);
+    color: #1a1a1a;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    margin: 10px 0;
+    width: 100%;
+    max-width: 150px;
+}
+
+#calculateFreteBtn:hover {
+    background: linear-gradient(135deg, #ffff40 0%, #fbff00 100%);
+    box-shadow: 0 6px 20px rgba(251, 255, 0, 0.4);
+    transform: translateY(-2px);
+}
+
+#calculateFreteBtn:active {
+    transform: translateY(0);
+}
+
+#freteResult {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #28a745;
+}
+
+#orderBtn {
+    margin-top: 25px;
+    padding: 14px 32px;
+    background: linear-gradient(135deg, #fbff00 0%, #e6e600 100%);
+    color: #1a1a1a;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.05rem;
+    font-weight: 800;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 8px 20px rgba(251, 255, 0, 0.3);
+}
+
+#orderBtn:hover {
+    background: linear-gradient(135deg, #ffff40 0%, #fbff00 100%);
+    box-shadow: 0 12px 30px rgba(251, 255, 0, 0.5);
+    transform: translateY(-3px);
+}
+
+#orderBtn:active {
+    transform: translateY(-1px);
+}
+
+#flavorsList li.selected {
+    background: linear-gradient(135deg, #fbff00 0%, #ffeb3b 100%);
+    color: #1a1a1a;
+    border-color: #1a1a1a;
+}
+
+/* Estilos para a página de carrinho */
+.carrinho-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 20px;
+    min-height: 80vh;
+}
+
+.carrinho-container {
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0px 0px 10px 2px rgb(0, 0, 0, 0.5);
+    width: 100%;
+    max-width: 800px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.carrinho-itens {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.carrinho-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+.carrinho-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 20px;
+    border-top: 2px solid #fbff00;
+}
+
+.carrinho-total h3 {
+    margin: 0;
+    color: #28a745;
+}
+
+.carrinho-detalhes {
+    margin: 20px 0;
+    padding: 20px;
+    background: linear-gradient(135deg, #f0f4ff 0%, #eff2ff 100%);
+    border-radius: 12px;
+    border: 2px solid #fbff00;
+    box-shadow: 0 4px 15px rgba(251, 255, 0, 0.1);
+}
+
+.carrinho-detalhes h3 {
+    margin-bottom: 15px;
+    color: #1a1a1a;
+    font-weight: 700;
+}
+
+.carrinho-detalhes form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.carrinho-detalhes label {
+    font-weight: 700;
+    color: #626d8a;
+    margin-bottom: 4px;
+}
+
+.carrinho-detalhes input {
+    padding: 11px 12px;
+    border: 2px solid #fbff00;
+    border-radius: 8px;
+    background: #fff;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.carrinho-detalhes input:focus {
+    outline: none;
+    border-color: #e6e600;
+    box-shadow: 0 0 0 3px rgba(251, 255, 0, 0.2);
+}
+
+/* Notificação */
+.notification {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background-color: #ff4444;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    display: none;
+    z-index: 1000;
+    max-width: 300px;
+    font-weight: 600;
+}
+
+.notification.show {
+    display: block;
+    animation: slideInRight 0.3s ease-out;
+}
+
+@keyframes slideInRight {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+#closeNotification {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    margin-left: 10px;
+}

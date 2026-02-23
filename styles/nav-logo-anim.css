@@ -1,0 +1,45 @@
+/* Zerar animações e glow do logo (remover efeitos) */
+:root{
+  --site-yellow: #fbff00;
+  --site-yellow-2: #ffd89b;
+  --site-blue:  #9fb3ff;
+}
+
+/* Reset completo: sem animação, sem background-clip, sem pseudo-elementos */
+#nav_logo,
+#nav_logo::before,
+#nav_logo svg {
+  animation: none !important;
+  transition: none !important;
+  filter: none !important;
+  -webkit-animation: none !important;
+  -webkit-transition: none !important;
+}
+
+/* Estilo simples e estático (amarelo do site) */
+#nav_logo {
+  display: inline-block;
+  position: relative;
+  font-size: 28px;
+  line-height: 1;
+  padding: 6px 8px;
+  color: var(--site-yellow);
+  background: none !important;
+  -webkit-background-clip: initial;
+  background-clip: initial;
+  -webkit-text-fill-color: initial;
+  text-shadow: 0 1px 0 rgba(0,0,0,0.15);
+}
+
+/* remover pseudo-elemento se existir */
+#nav_logo::before {
+  content: none !important;
+}
+
+/* garantir que qualquer svg dentro não anime */
+#nav_logo svg {
+  width: 1.2em;
+  height: 1.2em;
+  animation: none !important;
+  transform: none !important;
+}
